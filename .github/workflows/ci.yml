@@ -252,7 +252,7 @@ jobs:
           if [ -n "$(git status --porcelain --ignored -- cmd/)" ]; then
             git status --porcelain --ignored -- cmd/; exit 1
           fi
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: windows-installer-amd64
           path: |
