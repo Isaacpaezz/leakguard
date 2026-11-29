@@ -1,12 +1,12 @@
 module github.com/Isaacpaezz/leakguard
 
-go 1.25.0
+go 1.26.0
 
 require (
 	fyne.io/systray v1.12.2
 	github.com/Microsoft/go-winio v0.6.2
 	github.com/tailscale/wf v0.0.0-20240214030419-6fbb0a674ee6
-	golang.org/x/sys v0.46.0
+	golang.org/x/sys v0.50.0
 )
 
 require (
